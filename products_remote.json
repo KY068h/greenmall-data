@@ -1,0 +1,587 @@
+[
+  {
+    "productId": 1001,
+    "name": "老张红烧肉",
+    "pinyin": "laozhanghongshaorou lzhsr hongshaorou roushao laozhangsifangcai",
+    "desc": "选用当天现杀五花肉，冰糖炒色、黄酒焖足 90 分钟，肥而不腻、入口即化，配上一碗白米饭是标准的碳水快乐。",
+    "imgKey": "hogshaorou",
+    "price": 17,
+    "originPrice": 22,
+    "score": 4.7,
+    "monthSales": 61,
+    "categoryId": 1,
+    "shopName": "老张私房菜",
+    "deliveryMinutes": 31,
+    "deliveryFee": 2,
+    "tags": [
+      "招牌",
+      "现炒",
+      "下饭"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "标准份",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大份加量",
+        "extraPrice": 5
+      },
+      {
+        "specId": 3,
+        "name": "双人份",
+        "extraPrice": 12
+      }
+    ]
+  },
+  {
+    "productId": 1002,
+    "name": "麻婆豆腐",
+    "pinyin": "mapodoufu mpdf doufu mapo laozhangsifangcai",
+    "desc": "嫩豆腐配郫县豆瓣与汉源花椒，麻辣鲜香、豆腐完整不散，拌饭一绝。",
+    "imgKey": "doufu",
+    "price": 13,
+    "originPrice": 16,
+    "score": 4.6,
+    "monthSales": 78,
+    "categoryId": 1,
+    "shopName": "老张私房菜",
+    "deliveryMinutes": 28,
+    "deliveryFee": 2,
+    "tags": [
+      "川味",
+      "麻辣"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "不辣",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "微辣",
+        "extraPrice": 0
+      },
+      {
+        "specId": 3,
+        "name": "中辣",
+        "extraPrice": 0
+      },
+      {
+        "specId": 4,
+        "name": "特辣",
+        "extraPrice": 0
+      }
+    ]
+  },
+  {
+    "productId": 1003,
+    "name": "北京烤鸭（半只）",
+    "pinyin": "beijingkaoya bjky kaoya yajingweikaoyapu",
+    "desc": "果木明火烤制，皮脆肉嫩，配薄饼、甜面酱和葱丝，片鸭现切现送。",
+    "imgKey": "kaoya",
+    "price": 27,
+    "originPrice": 38,
+    "score": 4.9,
+    "monthSales": 74,
+    "categoryId": 1,
+    "shopName": "京味烤鸭铺",
+    "deliveryMinutes": 38,
+    "deliveryFee": 3,
+    "tags": [
+      "果木烤",
+      "片鸭"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "标准份",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大份加量",
+        "extraPrice": 5
+      },
+      {
+        "specId": 3,
+        "name": "双人份",
+        "extraPrice": 12
+      }
+    ]
+  },
+  {
+    "productId": 1004,
+    "name": "红烧排骨",
+    "pinyin": "hongshaopaigu hspg paigu laozhangsifangcai",
+    "desc": "肋排先焯后焖，酱汁浓稠挂勺，软骨酥烂，一份下去非常扎实。",
+    "imgKey": "paigu",
+    "price": 22,
+    "originPrice": 28,
+    "score": 4.5,
+    "monthSales": 81,
+    "categoryId": 1,
+    "shopName": "老张私房菜",
+    "deliveryMinutes": 28,
+    "deliveryFee": 2,
+    "tags": [
+      "大块肋排"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "标准份",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大份加量",
+        "extraPrice": 5
+      },
+      {
+        "specId": 3,
+        "name": "双人份",
+        "extraPrice": 12
+      }
+    ]
+  },
+  {
+    "productId": 1005,
+    "name": "招牌卤肉饭",
+    "pinyin": "zhaopailuroufan zplrf luroufan fan apobiangdang biandang",
+    "desc": "五花肉丁卤足 3 小时，浇在热米饭上，配溏心卤蛋与青菜，管饱管香。",
+    "imgKey": "gaijiaofan",
+    "price": 23,
+    "originPrice": 28,
+    "score": 4.6,
+    "monthSales": 136,
+    "categoryId": 2,
+    "shopName": "阿婆便当",
+    "deliveryMinutes": 25,
+    "deliveryFee": 2,
+    "tags": [
+      "管饱",
+      "含卤蛋"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "标准份",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大份加量",
+        "extraPrice": 5
+      },
+      {
+        "specId": 3,
+        "name": "双人份",
+        "extraPrice": 12
+      }
+    ]
+  },
+  {
+    "productId": 1006,
+    "name": "香辣鸡腿堡",
+    "pinyin": "xianglajituibao xljtb jitui hanbao meishizhaji",
+    "desc": "整块去骨鸡腿现炸，外皮酥脆带辣，配生菜与沙拉酱，附赠手套。",
+    "imgKey": "hb",
+    "price": 19,
+    "originPrice": 24,
+    "score": 4.7,
+    "monthSales": 132,
+    "categoryId": 2,
+    "shopName": "美式炸鸡汉堡",
+    "deliveryMinutes": 25,
+    "deliveryFee": 2,
+    "tags": [
+      "现炸",
+      "辣味"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "单人餐",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "双人餐",
+        "extraPrice": 15
+      },
+      {
+        "specId": 3,
+        "name": "全家桶",
+        "extraPrice": 28
+      }
+    ]
+  },
+  {
+    "productId": 1007,
+    "name": "特色烧烤拼盘",
+    "pinyin": "teseshaokaopinpan tsskpp shaokao bbq pinpan shenyeshaokaotan",
+    "desc": "羊肉串、烤五花、烤韭菜、烤茄子一次吃全，孜然辣椒面单独打包。",
+    "imgKey": "bbq",
+    "price": 42,
+    "originPrice": 58,
+    "score": 4.8,
+    "monthSales": 80,
+    "categoryId": 3,
+    "shopName": "深夜烧烤摊",
+    "deliveryMinutes": 43,
+    "deliveryFee": 4,
+    "tags": [
+      "夜宵",
+      "炭火"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "标准份",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大份加量",
+        "extraPrice": 5
+      },
+      {
+        "specId": 3,
+        "name": "双人份",
+        "extraPrice": 12
+      }
+    ]
+  },
+  {
+    "productId": 1008,
+    "name": "风味小龙虾",
+    "pinyin": "fengweixiaolongxia fwxlx xiaolongxia longxia shenyeshaokaotan",
+    "desc": "4-6 钱活虾现烧，十三香重口，附赠一次性手套与湿巾。",
+    "imgKey": "xlx",
+    "price": 19,
+    "originPrice": 25,
+    "score": 4.4,
+    "monthSales": 78,
+    "categoryId": 3,
+    "shopName": "深夜烧烤摊",
+    "deliveryMinutes": 40,
+    "deliveryFee": 4,
+    "tags": [
+      "重口",
+      "夜宵"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "不辣",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "微辣",
+        "extraPrice": 0
+      },
+      {
+        "specId": 3,
+        "name": "中辣",
+        "extraPrice": 0
+      },
+      {
+        "specId": 4,
+        "name": "特辣",
+        "extraPrice": 0
+      }
+    ]
+  },
+  {
+    "productId": 1009,
+    "name": "至尊芝士披萨",
+    "pinyin": "zhizunchishipisa zzcsps pisa pizza chishi yishipisa",
+    "desc": "双倍马苏里拉，饼底手拍，出炉 10 分钟内送达，拉丝才叫披萨。",
+    "imgKey": "pisa",
+    "price": 30,
+    "originPrice": 49,
+    "score": 4.8,
+    "monthSales": 128,
+    "categoryId": 5,
+    "shopName": "意式披萨工坊",
+    "deliveryMinutes": 35,
+    "deliveryFee": 3,
+    "tags": [
+      "拉丝",
+      "现烤"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "标准份",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大份加量",
+        "extraPrice": 5
+      },
+      {
+        "specId": 3,
+        "name": "双人份",
+        "extraPrice": 12
+      }
+    ]
+  },
+  {
+    "productId": 1010,
+    "name": "黄金薯条",
+    "pinyin": "huangjinshutiao hjst shutiao shu tiao fries meishizhaji",
+    "desc": "粗切冻薯现炸 3 分钟，撒海盐，附番茄酱两包，凉了会软建议趁热吃。",
+    "imgKey": "shutiao",
+    "price": 12,
+    "originPrice": 14,
+    "score": 4.6,
+    "monthSales": 168,
+    "categoryId": 5,
+    "shopName": "美式炸鸡汉堡",
+    "deliveryMinutes": 25,
+    "deliveryFee": 2,
+    "tags": [
+      "现炸"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "标准份",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大份加量",
+        "extraPrice": 5
+      },
+      {
+        "specId": 3,
+        "name": "双人份",
+        "extraPrice": 12
+      }
+    ]
+  },
+  {
+    "productId": 1011,
+    "name": "脆皮炸鸡",
+    "pinyin": "cuipizhaji cpzj zhaji friedchicken meishizhaji",
+    "desc": "腌制 12 小时，裹粉两遍高温复炸，皮脆到有声音，撒椒盐或甜辣粉。",
+    "imgKey": "zhaji",
+    "price": 16,
+    "originPrice": 21,
+    "score": 4.9,
+    "monthSales": 156,
+    "categoryId": 5,
+    "shopName": "美式炸鸡汉堡",
+    "deliveryMinutes": 28,
+    "deliveryFee": 2,
+    "tags": [
+      "皮脆",
+      "人气"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "单人餐",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "双人餐",
+        "extraPrice": 15
+      },
+      {
+        "specId": 3,
+        "name": "全家桶",
+        "extraPrice": 28
+      }
+    ]
+  },
+  {
+    "productId": 1012,
+    "name": "珍珠奶茶",
+    "pinyin": "zhenzhunaicha zznc naicha milktea zhenzhu chayanchayu",
+    "desc": "锡兰红茶现泡，加黑糖珍珠，可选择甜度与冰量，默认七分糖。",
+    "imgKey": "naicha",
+    "price": 15,
+    "originPrice": 18,
+    "score": 5,
+    "monthSales": 222,
+    "categoryId": 4,
+    "shopName": "茶言茶语",
+    "deliveryMinutes": 18,
+    "deliveryFee": 2,
+    "tags": [
+      "现泡",
+      "黑糖珍珠"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "中杯 / 常温",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大杯 / 少冰",
+        "extraPrice": 3
+      },
+      {
+        "specId": 3,
+        "name": "大杯 / 去冰 + 加珍珠",
+        "extraPrice": 6
+      }
+    ]
+  },
+  {
+    "productId": 1013,
+    "name": "现磨冰美式",
+    "pinyin": "xianmobingmeishi xmbms meishi coffee kafei chayanchayu",
+    "desc": "当日烘焙豆现磨萃取，双份浓缩配冰水，提神不加糖。",
+    "imgKey": "kafei",
+    "price": 24,
+    "originPrice": 26,
+    "score": 4.7,
+    "monthSales": 100,
+    "categoryId": 4,
+    "shopName": "茶言茶语",
+    "deliveryMinutes": 21,
+    "deliveryFee": 2,
+    "tags": [
+      "0 糖",
+      "双份浓缩"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "中杯 / 常温",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大杯 / 少冰",
+        "extraPrice": 3
+      },
+      {
+        "specId": 3,
+        "name": "大杯 / 去冰 + 加珍珠",
+        "extraPrice": 6
+      }
+    ]
+  },
+  {
+    "productId": 1014,
+    "name": "鲜榨芒果汁",
+    "pinyin": "xianzhamangguozhi xzmggz mangguo mango juice guozhi chayanchayu",
+    "desc": "当天芒果现榨，不加水不加糖，浓稠到需要用吸管慢慢吸。",
+    "imgKey": "guozhi",
+    "price": 13,
+    "originPrice": 16,
+    "score": 4.6,
+    "monthSales": 99,
+    "categoryId": 4,
+    "shopName": "茶言茶语",
+    "deliveryMinutes": 18,
+    "deliveryFee": 2,
+    "tags": [
+      "鲜榨",
+      "无添加"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "中杯 / 常温",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大杯 / 少冰",
+        "extraPrice": 3
+      },
+      {
+        "specId": 3,
+        "name": "大杯 / 去冰 + 加珍珠",
+        "extraPrice": 6
+      }
+    ]
+  },
+  {
+    "productId": 1015,
+    "name": "藤椒鸡排（新品）",
+    "pinyin": "tengjiaojipai tjjp jipai new zhaji",
+    "desc": "腌制 12 小时，裹粉两遍高温复炸，皮脆到有声音，撒椒盐或甜辣粉。",
+    "imgKey": "zhaji",
+    "price": 18,
+    "originPrice": 24,
+    "score": 4.8,
+    "monthSales": 36,
+    "categoryId": 5,
+    "shopName": "美式炸鸡汉堡",
+    "deliveryMinutes": 25,
+    "deliveryFee": 2,
+    "tags": [
+      "网络专享",
+      "新品"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "单人餐",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "双人餐",
+        "extraPrice": 15
+      },
+      {
+        "specId": 3,
+        "name": "全家桶",
+        "extraPrice": 28
+      }
+    ]
+  },
+  {
+    "productId": 1016,
+    "name": "杨枝甘露",
+    "pinyin": "yangzhiganlu yzgl mangguo naicha",
+    "desc": "锡兰红茶现泡，加黑糖珍珠，可选择甜度与冰量，默认七分糖。",
+    "imgKey": "guozhi",
+    "price": 16,
+    "originPrice": 20,
+    "score": 4.9,
+    "monthSales": 88,
+    "categoryId": 4,
+    "shopName": "茶言茶语",
+    "deliveryMinutes": 26,
+    "deliveryFee": 2,
+    "tags": [
+      "网络专享",
+      "新品"
+    ],
+    "specs": [
+      {
+        "specId": 1,
+        "name": "中杯 / 常温",
+        "extraPrice": 0
+      },
+      {
+        "specId": 2,
+        "name": "大杯 / 少冰",
+        "extraPrice": 3
+      },
+      {
+        "specId": 3,
+        "name": "大杯 / 去冰 + 加珍珠",
+        "extraPrice": 6
+      }
+    ]
+  }
+]
